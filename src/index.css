@@ -1,0 +1,261 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent-gold: #E8B647;
+  --color-on-accent-gold: #14242E;
+  --color-footer-parchment: #14242E;
+  --color-on-footer-parchment: #F8FAFC;
+  --color-whatsapp: #25D366;
+  --color-whatsapp-dark: #128C7E;
+  --color-light-primary: #1B3B4B;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #275268;
+  --color-light-on-primary-container: #FFFFFF;
+  --color-light-secondary: #C85A28;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #E06D38;
+  --color-light-on-secondary-container: #FFFFFF;
+  --color-light-tertiary: #174A38;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #21664E;
+  --color-light-on-tertiary-container: #FFFFFF;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #F9F8F6;
+  --color-light-on-background: #1A1E21;
+  --color-light-surface: #F9F8F6;
+  --color-light-surface-dim: #E3E0DB;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F2F0EC;
+  --color-light-surface-container: #EAE7E1;
+  --color-light-surface-container-high: #E1DDD5;
+  --color-light-surface-container-highest: #D8D3C9;
+  --color-light-on-surface: #1A1E21;
+  --color-light-surface-variant: #E6E3DD;
+  --color-light-on-surface-variant: #454A4F;
+  --color-light-outline: #757B80;
+  --color-light-outline-variant: #C7C4BE;
+  --color-light-inverse-surface: #2B3033;
+  --color-light-inverse-on-surface: #F2F1EE;
+  --color-light-inverse-primary: #95C8E0;
+  --color-light-shadow: #000000;
+  --color-light-scrim: #000000;
+
+  --radius-sm: 4px;
+  --radius: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-page-margin: 32px;
+
+  --font-display: "Gelasio", serif;
+  --font-headline: "Gelasio", serif;
+  --font-title: "Lato", sans-serif;
+  --font-body: "Lato", sans-serif;
+  --font-label: "Lato", sans-serif;
+  --font-mono: "Spline Sans Mono", monospace;
+
+  --text-display-lg: 44px;
+  --text-display-lg--line-height: 52px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 700;
+
+  --text-display-lg-mobile: 30px;
+  --text-display-lg-mobile--line-height: 38px;
+  --text-display-lg-mobile--letter-spacing: -0.25px;
+  --text-display-lg-mobile--font-weight: 700;
+
+  --text-headline-lg: 32px;
+  --text-headline-lg--line-height: 40px;
+  --text-headline-lg--letter-spacing: -0.25px;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-md: 24px;
+  --text-headline-md--line-height: 32px;
+  --text-headline-md--letter-spacing: 0px;
+  --text-headline-md--font-weight: 700;
+
+  --text-title-lg: 20px;
+  --text-title-lg--line-height: 28px;
+  --text-title-lg--letter-spacing: 0px;
+  --text-title-lg--font-weight: 700;
+
+  --text-title-md: 16px;
+  --text-title-md--line-height: 24px;
+  --text-title-md--letter-spacing: 0.1px;
+  --text-title-md--font-weight: 700;
+
+  --text-body-lg: 18px;
+  --text-body-lg--line-height: 28px;
+  --text-body-lg--letter-spacing: 0px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 15px;
+  --text-body-md--line-height: 22px;
+  --text-body-md--letter-spacing: 0.1px;
+  --text-body-md--font-weight: 400;
+
+  --text-body-sm: 13px;
+  --text-body-sm--line-height: 18px;
+  --text-body-sm--letter-spacing: 0.1px;
+  --text-body-sm--font-weight: 400;
+
+  --text-label-lg: 15px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.2px;
+  --text-label-lg--font-weight: 700;
+
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 0.3px;
+  --text-label-sm--font-weight: 700;
+
+  --text-mono-md: 14px;
+  --text-mono-md--line-height: 20px;
+  --text-mono-md--letter-spacing: 0px;
+  --text-mono-md--font-weight: 500;
+
+  --transition-duration-state-change: 150ms;
+  --transition-duration-surface-enter: 250ms;
+  --transition-timing-function-state-change: ease-out;
+  --transition-timing-function-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+}
+
+.material-symbols-outlined,
+.material-symbols-rounded,
+.material-symbols-sharp,
+.material-icons {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+.font-devanagari {
+  font-family: "Noto Sans Devanagari", "Lato", sans-serif;
+}
+
+/* 5D Multi-Layered Tactile Crosshatch & Ambient Glow Texture */
+.surface-3d-texture {
+  background-image:
+    radial-gradient(ellipse at 20% 20%, rgba(232, 182, 71, 0.14) 0%, transparent 55%),
+    radial-gradient(ellipse at 85% 75%, rgba(27, 59, 75, 0.08) 0%, transparent 55%),
+    repeating-linear-gradient(45deg, rgba(27, 59, 75, 0.025) 0px, rgba(27, 59, 75, 0.025) 1px, transparent 1px, transparent 14px),
+    repeating-linear-gradient(-45deg, rgba(200, 90, 40, 0.025) 0px, rgba(200, 90, 40, 0.025) 1px, transparent 1px, transparent 14px);
+}
+
+/* 5D Volumetric Slate-Teal Push Button */
+.btn-3d-navy {
+  background: linear-gradient(175deg, #356B85 0%, #224B5E 48%, #153240 100%);
+  border-top: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow:
+    inset 0 2px 1px rgba(255, 255, 255, 0.32),
+    inset 0 -3px 4px rgba(0, 0, 0, 0.28),
+    0 6px 0 #0A1B24,
+    0 12px 20px -4px rgba(10, 27, 36, 0.48),
+    0 20px 32px -8px rgba(27, 59, 75, 0.28);
+  transform: translateY(0);
+  transition: transform 150ms ease-out, box-shadow 150ms ease-out;
+}
+.btn-3d-navy:hover {
+  background: linear-gradient(175deg, #3D7A96 0%, #28576D 48%, #193B4B 100%);
+  transform: translateY(-2px);
+  box-shadow:
+    inset 0 2px 1px rgba(255, 255, 255, 0.4),
+    inset 0 -3px 4px rgba(0, 0, 0, 0.28),
+    0 8px 0 #0A1B24,
+    0 16px 26px -4px rgba(10, 27, 36, 0.52),
+    0 26px 38px -8px rgba(27, 59, 75, 0.32);
+}
+.btn-3d-navy:active {
+  transform: translateY(4px);
+  box-shadow:
+    inset 0 2px 2px rgba(0, 0, 0, 0.25),
+    0 2px 0 #0A1B24,
+    0 5px 10px -2px rgba(10, 27, 36, 0.45);
+}
+
+/* 5D Volumetric Copper-Amber Push Button */
+.btn-3d-gold {
+  background: linear-gradient(175deg, #C75624 0%, #AE4618 50%, #8E360E 100%);
+  border-top: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow:
+    inset 0 2px 1px rgba(255, 255, 255, 0.45),
+    inset 0 -3px 4px rgba(0, 0, 0, 0.22),
+    0 6px 0 #752C0D,
+    0 12px 20px -4px rgba(117, 44, 13, 0.45),
+    0 20px 30px -8px rgba(200, 90, 40, 0.3);
+  transform: translateY(0);
+  transition: transform 150ms ease-out, box-shadow 150ms ease-out;
+}
+.btn-3d-gold:hover {
+  background: linear-gradient(175deg, #D4622E 0%, #B84D1D 50%, #983B12 100%);
+  transform: translateY(-2px);
+  box-shadow:
+    inset 0 2px 1px rgba(255, 255, 255, 0.52),
+    inset 0 -3px 4px rgba(0, 0, 0, 0.22),
+    0 8px 0 #752C0D,
+    0 16px 26px -4px rgba(117, 44, 13, 0.5),
+    0 26px 36px -8px rgba(200, 90, 40, 0.35);
+}
+.btn-3d-gold:active {
+  transform: translateY(4px);
+  box-shadow:
+    inset 0 2px 2px rgba(0, 0, 0, 0.22),
+    0 2px 0 #752C0D,
+    0 5px 10px -2px rgba(117, 44, 13, 0.42);
+}
+
+/* 5D Multi-Plane Floating Metric Card */
+.card-3d-metric {
+  background: linear-gradient(165deg, #FFFFFF 0%, #FAF8F4 55%, #EFECE5 100%);
+  box-shadow:
+    inset 0 2px 0 #FFFFFF,
+    inset 0 -2px 4px rgba(27, 59, 75, 0.06),
+    0 7px 0 #D2CCC0,
+    0 16px 28px -6px rgba(27, 59, 75, 0.16),
+    0 26px 42px -12px rgba(200, 90, 40, 0.12);
+}
+
+/* 5D Deep Forest Pine Course Card with Metallic Gold Rim */
+.card-3d-course {
+  background: linear-gradient(155deg, #287A5D 0%, #174A38 52%, #0C2B20 100%);
+  box-shadow:
+    inset 0 2px 1px rgba(255, 255, 255, 0.3),
+    inset 0 -4px 8px rgba(0, 0, 0, 0.32),
+    0 8px 0 #061A13,
+    0 18px 32px -6px rgba(6, 26, 19, 0.48),
+    0 28px 46px -10px rgba(23, 74, 56, 0.35);
+}
+
+/* 5D Deeply Recessed Input */
+.input-3d-recessed {
+  box-shadow:
+    inset 0 3px 6px rgba(14, 33, 43, 0.16),
+    inset 0 1px 2px rgba(0, 0, 0, 0.08),
+    0 1px 0 rgba(255, 255, 255, 0.22);
+}
+
+/* 5D Volumetric Framed Media */
+.frame-3d-gold {
+  box-shadow:
+    0 6px 0 #B8881C,
+    0 16px 30px -6px rgba(14, 33, 43, 0.38),
+    0 28px 48px -12px rgba(232, 182, 71, 0.25);
+}

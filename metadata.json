@@ -1,0 +1,6 @@
+{
+  "name": "RM-Vidya",
+  "description": "RM-Vidya — Computer, Stenography & Typing Online Test Portal (ज्ञान से नई उड़ान)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

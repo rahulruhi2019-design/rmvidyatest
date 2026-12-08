@@ -1,0 +1,952 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RM-Vidya — Computer MCQ Test</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="598658e8534ac8cb===../../design-systems/3d-slate-copper/tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent-gold': '#E8B647',
+        'on-accent-gold': '#14242E',
+        'footer-parchment': '#14242E',
+        'on-footer-parchment': '#F8FAFC',
+        'whatsapp': '#25D366',
+        'whatsapp-dark': '#128C7E',
+        'light-primary': '#1B3B4B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#275268',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#C85A28',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E06D38',
+        'light-on-secondary-container': '#FFFFFF',
+        'light-tertiary': '#174A38',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#21664E',
+        'light-on-tertiary-container': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F8F6',
+        'light-on-background': '#1A1E21',
+        'light-surface': '#F9F8F6',
+        'light-surface-dim': '#E3E0DB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F0EC',
+        'light-surface-container': '#EAE7E1',
+        'light-surface-container-high': '#E1DDD5',
+        'light-surface-container-highest': '#D8D3C9',
+        'light-on-surface': '#1A1E21',
+        'light-surface-variant': '#E6E3DD',
+        'light-on-surface-variant': '#454A4F',
+        'light-outline': '#757B80',
+        'light-outline-variant': '#C7C4BE',
+        'light-inverse-surface': '#2B3033',
+        'light-inverse-on-surface': '#F2F1EE',
+        'light-inverse-primary': '#95C8E0',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Gelasio"', 'sans-serif'],
+        'headline': ['"Gelasio"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Gelasio:wght@600;700&amp;family=Lato:wght@400;700&amp;family=Noto+Sans+Devanagari:wght@400;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .font-devanagari {
+      font-family: 'Noto Sans Devanagari', 'Lato', sans-serif;
+    }
+
+    /* 5D Multi-Layered Tactile Crosshatch & Ambient Glow Texture */
+    .surface-3d-texture {
+      background-image:
+        radial-gradient(ellipse at 20% 20%, rgba(232, 182, 71, 0.14) 0%, transparent 55%),
+        radial-gradient(ellipse at 85% 75%, rgba(27, 59, 75, 0.08) 0%, transparent 55%),
+        repeating-linear-gradient(45deg, rgba(27, 59, 75, 0.025) 0px, rgba(27, 59, 75, 0.025) 1px, transparent 1px, transparent 14px),
+        repeating-linear-gradient(-45deg, rgba(200, 90, 40, 0.025) 0px, rgba(200, 90, 40, 0.025) 1px, transparent 1px, transparent 14px);
+    }
+
+    /* 5D Volumetric Slate-Teal Push Button */
+    .btn-3d-navy {
+      background: linear-gradient(175deg, #356B85 0%, #224B5E 48%, #153240 100%);
+      border-top: 1px solid rgba(255, 255, 255, 0.35);
+      box-shadow:
+        inset 0 2px 1px rgba(255, 255, 255, 0.32),
+        inset 0 -3px 4px rgba(0, 0, 0, 0.28),
+        0 6px 0 #0A1B24,
+        0 12px 20px -4px rgba(10, 27, 36, 0.48),
+        0 20px 32px -8px rgba(27, 59, 75, 0.28);
+      transform: translateY(0);
+      transition: transform 150ms ease-out, box-shadow 150ms ease-out;
+    }
+    .btn-3d-navy:hover {
+      background: linear-gradient(175deg, #3D7A96 0%, #28576D 48%, #193B4B 100%);
+      transform: translateY(-2px);
+      box-shadow:
+        inset 0 2px 1px rgba(255, 255, 255, 0.4),
+        inset 0 -3px 4px rgba(0, 0, 0, 0.28),
+        0 8px 0 #0A1B24,
+        0 16px 26px -4px rgba(10, 27, 36, 0.52),
+        0 26px 38px -8px rgba(27, 59, 75, 0.32);
+    }
+    .btn-3d-navy:active {
+      transform: translateY(4px);
+      box-shadow:
+        inset 0 2px 2px rgba(0, 0, 0, 0.25),
+        0 2px 0 #0A1B24,
+        0 5px 10px -2px rgba(10, 27, 36, 0.45);
+    }
+
+    /* 5D Volumetric Copper-Amber Push Button (high-contrast deep copper) */
+    .btn-3d-gold {
+      background: linear-gradient(175deg, #C75624 0%, #AE4618 50%, #8E360E 100%);
+      border-top: 1px solid rgba(255, 255, 255, 0.38);
+      box-shadow:
+        inset 0 2px 1px rgba(255, 255, 255, 0.35),
+        inset 0 -3px 4px rgba(0, 0, 0, 0.24),
+        0 6px 0 #5E2106,
+        0 12px 20px -4px rgba(94, 33, 6, 0.45),
+        0 20px 30px -8px rgba(174, 70, 24, 0.3);
+      transform: translateY(0);
+      transition: transform 150ms ease-out, box-shadow 150ms ease-out;
+    }
+    .btn-3d-gold:hover {
+      background: linear-gradient(175deg, #D35F2B 0%, #B84D1D 50%, #983B11 100%);
+      transform: translateY(-2px);
+      box-shadow:
+        inset 0 2px 1px rgba(255, 255, 255, 0.42),
+        inset 0 -3px 4px rgba(0, 0, 0, 0.24),
+        0 8px 0 #5E2106,
+        0 16px 26px -4px rgba(94, 33, 6, 0.5),
+        0 26px 36px -8px rgba(174, 70, 24, 0.35);
+    }
+    .btn-3d-gold:active {
+      transform: translateY(4px);
+      box-shadow:
+        inset 0 2px 2px rgba(0, 0, 0, 0.22),
+        0 2px 0 #5E2106,
+        0 5px 10px -2px rgba(94, 33, 6, 0.42);
+    }
+
+    /* 5D Multi-Plane Floating Card */
+    .card-3d-metric {
+      background: linear-gradient(165deg, #FFFFFF 0%, #FAF8F4 55%, #EFECE5 100%);
+      box-shadow:
+        inset 0 2px 0 #FFFFFF,
+        inset 0 -2px 4px rgba(27, 59, 75, 0.06),
+        0 7px 0 #D2CCC0,
+        0 16px 28px -6px rgba(27, 59, 75, 0.16),
+        0 26px 42px -12px rgba(200, 90, 40, 0.12);
+    }
+
+    /* 5D Deeply Recessed Input */
+    .input-3d-recessed {
+      box-shadow:
+        inset 0 3px 6px rgba(14, 33, 43, 0.24),
+        inset 0 1px 2px rgba(0, 0, 0, 0.12),
+        0 1px 0 rgba(255, 255, 255, 0.22);
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Utility Bar -->
+    <div class="bg-light-surface-container-low border-b border-light-outline-variant relative z-40">
+      <div class="max-w-7xl mx-auto px-page-margin py-1.5 flex items-center justify-end gap-gutter-md">
+        <div id="google_translate_element" class="relative group">
+          <button type="button" aria-expanded="false" aria-haspopup="true" onclick="const m=this.nextElementSibling; const open=!m.classList.contains(&#39;hidden&#39;); m.classList.toggle(&#39;hidden&#39;); this.setAttribute(&#39;aria-expanded&#39;, String(!open));" class="inline-flex items-center gap-gutter-xs bg-light-surface-container-lowest border border-light-outline-variant rounded-sm px-2.5 py-1 shadow-sm text-label-sm font-label text-light-on-surface hover:border-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">translate</span>
+            <span data-design-text-token="label-sm" class="text-light-on-surface-variant">Google Translate:</span>
+            <span data-design-text-token="label-sm" class="font-bold text-light-primary">English</span>
+            <span class="material-symbols-outlined text-body-sm text-light-on-surface-variant" aria-hidden="true">expand_more</span>
+          </button>
+
+          <div class="hidden group-hover:block group-focus-within:block absolute right-0 top-full pt-1.5 w-56 z-50">
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md shadow-xl py-1.5 flex flex-col">
+              <div class="px-3 py-1.5 border-b border-light-outline-variant flex items-center justify-between">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Select Language</span>
+                <span class="material-symbols-outlined text-body-sm text-light-primary" aria-hidden="true">g_translate</span>
+              </div>
+              <a href="#lang-en" class="flex items-center justify-between px-3 py-2 text-label-sm font-label bg-light-surface-container-low text-light-primary font-bold">
+                <span data-design-text-token="label-sm">English</span>
+                <span class="material-symbols-outlined text-body-sm" aria-hidden="true">check</span>
+              </a>
+              <a href="#lang-hi" class="px-3 py-2 text-label-sm font-label text-light-on-surface hover:bg-light-surface-container-low hover:text-light-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-sm">हिन्दी (Hindi)</span>
+              </a>
+              <a href="#lang-pa" class="px-3 py-2 text-label-sm font-label text-light-on-surface hover:bg-light-surface-container-low hover:text-light-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-sm">ਪੰਜਾਬੀ (Punjabi)</span>
+              </a>
+              <a href="#lang-mr" class="px-3 py-2 text-label-sm font-label text-light-on-surface hover:bg-light-surface-container-low hover:text-light-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-sm">मराठी (Marathi)</span>
+              </a>
+              <a href="#lang-gu" class="px-3 py-2 text-label-sm font-label text-light-on-surface hover:bg-light-surface-container-low hover:text-light-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-sm">ગુજરાતી (Gujarati)</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <span class="h-4 w-px bg-light-outline-variant" aria-hidden="true"></span>
+
+        <a href="#login" class="inline-flex items-center gap-gutter-xs text-label-sm font-label text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">login</span>
+          <span data-design-text-token="label-sm">Login / Register</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Main Navigation Header -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant shadow-md sticky top-0 z-30">
+      <div class="max-w-7xl mx-auto px-4 sm:px-page-margin py-2.5 sm:py-3 flex items-center justify-between gap-3 lg:gap-gutter-lg">
+        <a href="../home-3d-slate-copper/RMvidyaHome3DSlateCopper.html" class="flex items-center gap-2.5 sm:gap-gutter-sm shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDPUk-UUb0vGlgRlkibuE6DnnnCQ5YzIcMWSNS7knlcYn68IMKhkXCM1GdRv_D-jQ4VJJUxTenTZJQt7YWqaRjOTtYWYXRReiapqLvqd390Wkjd9bNkqtASya118aXFseT9qaxioNdzHH2rf4RkyZkQbJ6EnDgGXCZsOT6Oh4GUaTUXziEmELIgbzrlYNWTkuxg5LInvmGd-gmZyXL9G2ZwpZZLZN8X6j-r3Wd__XVXNP54Dfb9XyF-7tw" alt="RM-Vidya Emblem Logo" class="w-14 h-14 sm:w-20 sm:h-20 lg:w-24 lg:h-24 rounded-full object-cover border-2 border-accent-gold shadow-md shrink-0" data-stitch-original-src="35f146e9eb7d9a09===../../uploads/final-logo-b1b8c9.png">
+          <div class="flex flex-col">
+            <span data-design-text-token="display-sm" class="font-headline text-2xl sm:text-4xl lg:text-[42px] font-bold tracking-tight leading-none border-b-2 border-accent-gold pb-0.5 inline-block"><span class="text-light-primary">RM</span><span class="text-light-secondary">-Vidya</span></span>
+            <span data-design-text-token="label-sm" class="font-devanagari text-label-sm text-light-tertiary mt-0.5">ज्ञान से नई उड़ान</span>
+            <span data-design-text-token="label-sm" class="hidden sm:inline font-label text-label-sm text-light-on-surface-variant">Computer, Steno &amp; Typing Portal</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-lg xl:gap-gutter-xl">
+          <a href="../home-3d-slate-copper/RMvidyaHome3DSlateCopper.html" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change pb-1">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="../home-3d-slate-copper/RMvidyaHome3DSlateCopper.html#about" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change pb-1">
+            <span data-design-text-token="label-lg">About RM-Vidya</span>
+          </a>
+          <div class="relative group" data-courses-dropdown>
+            <button type="button" aria-expanded="false" aria-haspopup="true" onclick="const m=this.nextElementSibling; const open=!m.classList.contains(&#39;hidden&#39;); m.classList.toggle(&#39;hidden&#39;); this.setAttribute(&#39;aria-expanded&#39;, String(!open));" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary border-b-2 border-light-primary pb-1 transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">Courses</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">expand_more</span>
+            </button>
+
+            <div class="hidden group-hover:block group-focus-within:block absolute left-0 top-full pt-2 w-64 z-50">
+              <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md shadow-lg py-2 flex flex-col">
+                <a href="#mcq-workspace" class="flex items-center justify-between px-4 py-2.5 text-label-sm font-label bg-light-surface-container-low text-light-primary font-bold">
+                  <span data-design-text-token="label-sm">Computer MCQ Test</span>
+                </a>
+                <a href="#typing" class="flex items-center justify-between px-4 py-2.5 text-label-sm font-label text-light-on-surface hover:bg-light-surface-container-low hover:text-light-primary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-sm">Typing Test</span>
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">chevron_right</span>
+                </a>
+                <a href="#steno" class="flex items-center justify-between px-4 py-2.5 text-label-sm font-label text-light-on-surface hover:bg-light-surface-container-low hover:text-light-primary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-sm">Stenography Test</span>
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">chevron_right</span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <a href="../home-3d-slate-copper/RMvidyaHome3DSlateCopper.html#guidance" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change pb-1">
+            <span data-design-text-token="label-lg">Guidance Videos</span>
+          </a>
+          <a href="#contact" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change pb-1">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-2 sm:gap-gutter-sm shrink-0">
+          <a data-component-id="button-icon" data-component-type="button" data-component-variant="icon" href="https://wa.me/919992502807" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp (+91 9992502807)" title="Chat on WhatsApp: +91 9992502807" class="inline-flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-light-tertiary text-light-on-tertiary shadow-md hover:-translate-y-0.5 active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-tertiary transition-transform duration-state-change ease-state-change">
+            <svg class="w-5 h-5 sm:w-6 sm:h-6 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.016-1.297-4.984-4.328-5.141-4.531-.141-.203-1.219-1.625-1.219-3.109s.766-2.203 1.047-2.5c.266-.297.594-.375.797-.375.188 0 .391 0 .563.016.172.016.406-.078.641.484.25.578.828 2.016.906 2.156.078.156.125.328.016.531-.094.203-.156.328-.297.5-.156.172-.313.391-.453.516-.156.156-.313.313-.125.625.188.313.813 1.344 1.75 2.172 1.203 1.078 2.219 1.406 2.531 1.563.313.156.5.125.688-.078.188-.219.797-.938 1.016-1.25.203-.313.422-.266.703-.156.297.109 1.844.875 2.156 1.031.313.156.516.234.594.359.078.141.078.797-.172 1.5z"></path>
+            </svg>
+          </a>
+          <button type="button" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Toggle navigation menu" onclick="const d=document.getElementById(&#39;mobile-nav-drawer&#39;); const open=d.classList.contains(&#39;hidden&#39;); d.classList.toggle(&#39;hidden&#39;); this.setAttribute(&#39;aria-expanded&#39;, String(open));" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-md border border-light-outline-variant bg-light-surface-container-low text-light-primary hover:border-light-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav-drawer" aria-label="Mobile Navigation" class="hidden lg:hidden border-t border-light-outline-variant bg-light-surface-container-low px-4 sm:px-page-margin py-3">
+        <div class="flex flex-col gap-1">
+          <a href="../google-translate-dropdown/RMvidyaGoogleTranslateDropdown.html" class="px-3 py-2.5 rounded-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-lowest">Home</a>
+          <a href="../computer-mcq-dashboard/RMvidyaComputerMcqDashboard.html" class="px-3 py-2.5 rounded-sm font-label text-label-lg text-light-primary bg-light-surface-container-lowest">Computer MCQ Tests</a>
+          <a href="../typing-test/RMvidyaTypingTest.html" class="px-3 py-2.5 rounded-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-lowest">Typing Test</a>
+          <a href="../stenography-test/RMvidyaStenographyTest.html" class="px-3 py-2.5 rounded-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-lowest">Stenography Test</a>
+          <a href="../test-result-dashboard/RMvidyaTestResultDashboard.html" class="px-3 py-2.5 rounded-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-lowest">My Results</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="mcq-workspace" class="flex-1 bg-light-surface surface-3d-texture">
+      <!-- Course Fee Access Guard (shown only when logged-in candidate hasn't paid for Computer MCQ) -->
+      <div id="course-fee-lock-banner" class="hidden max-w-3xl mx-auto my-8 px-4 sm:px-page-margin">
+        <div class="card-3d-metric border-2 border-light-error rounded-lg p-6 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-2 text-light-error">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">lock</span>
+            <h2 class="font-headline text-headline-md">Course Locked — Fee Not Paid</h2>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant">You are logged in, but your paid plan does not include Computer MCQ Tests.</p>
+          <div class="flex flex-wrap gap-3">
+            <a href="../candidate-login/RMvidyaCandidateLogin.html" class="btn-3d-navy px-4 py-2.5 rounded-sm text-light-on-primary font-label text-label-sm">Go to My Paid Course(s)</a>
+            <a href="../candidate-register/RMvidyaCandidateRegister.html" class="btn-3d-gold px-4 py-2.5 rounded-sm text-white font-label text-label-sm">Register &amp; Pay Fee for This Course</a>
+          </div>
+        </div>
+      </div>
+      <script>
+        (function(){
+          try{
+            var raw = localStorage.getItem('rmvidya_active_candidate');
+            if(!raw) return;
+            var cand = JSON.parse(raw);
+            if(cand && Array.isArray(cand.paidCourses) && cand.paidCourses.indexOf('computer-mcq') === -1){
+              var b = document.getElementById('course-fee-lock-banner');
+              var m = document.getElementById('mcq-workspace');
+              if(b && m){
+                Array.prototype.forEach.call(m.children, function(el){ if(el !== b && el.tagName !== 'SCRIPT') el.classList.add('hidden'); });
+                b.classList.remove('hidden');
+              }
+            }
+          }catch(e){}
+        })();
+      </script>
+
+      <!-- Exam Header Banner -->
+      <section class="bg-light-surface-container-low border-b border-light-outline-variant py-gutter-lg">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col lg:flex-row lg:items-center lg:justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <nav aria-label="Breadcrumb" class="flex items-center gap-gutter-xs text-label-sm font-label text-light-on-surface-variant">
+              <a href="../home-3d-slate-copper/RMvidyaHome3DSlateCopper.html" class="hover:text-light-primary">Home</a>
+              <span aria-hidden="true">/</span>
+              <span>Courses</span>
+              <span aria-hidden="true">/</span>
+              <span class="text-light-primary font-bold">Computer MCQ Test</span>
+            </nav>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">
+              Computer MCQ Test <span id="exam-set-label" class="text-light-primary">— Test 1</span>
+            </h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              MS Office • Internet, HTML/DHTML • Windows &amp; Computer Fundamentals • Networking (30 MCQs • 15 Mins • Equal Topics)
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-md">
+            <div class="card-3d-metric border border-accent-gold rounded-md px-4 py-2.5 flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">timer</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Time Remaining</span>
+                <span id="exam-timer" data-design-text-token="title-lg" class="font-mono text-title-lg font-bold text-light-primary tabular-nums">15:00</span>
+              </div>
+            </div>
+
+            <button id="start-exam-btn" type="button" class="btn-3d-navy px-5 py-3 rounded-md text-light-on-primary font-label text-label-lg inline-flex items-center gap-gutter-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">play_arrow</span>
+              <span data-design-text-token="label-lg">Start Test</span>
+            </button>
+
+            <button id="submit-exam-top" type="button" class="hidden btn-3d-gold px-5 py-3 rounded-md text-white font-label text-label-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold">
+              <span data-design-text-token="label-lg">Submit Test</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pre-Test Start Gate (Test starts only when candidate clicks Start Test) -->
+      <section id="mcq-start-gate" class="py-gutter-xl">
+        <div class="max-w-2xl mx-auto px-4 sm:px-page-margin">
+          <div class="card-3d-metric border-2 border-accent-gold rounded-lg p-6 sm:p-8 flex flex-col gap-gutter-md text-center items-center">
+            <span class="material-symbols-outlined text-headline-lg text-light-primary" aria-hidden="true">quiz</span>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+              Ready to Begin Computer MCQ Test
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              30 Multiple Choice Questions • 15 Minutes Duration • Equal questions from MS Office, Internet &amp; HTML/DHTML, Windows &amp; Fundamentals, and Networking.
+            </p>
+            <div class="grid grid-cols-3 gap-gutter-sm w-full max-w-md py-2">
+              <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-3">
+                <p class="font-mono text-title-md font-bold text-light-primary tabular-nums">30</p>
+                <p class="font-label text-label-sm text-light-on-surface-variant">Questions</p>
+              </div>
+              <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-3">
+                <p class="font-mono text-title-md font-bold text-light-primary tabular-nums">15:00</p>
+                <p class="font-label text-label-sm text-light-on-surface-variant">Minutes</p>
+              </div>
+              <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-3">
+                <p class="font-mono text-title-md font-bold text-light-tertiary tabular-nums">4</p>
+                <p class="font-label text-label-sm text-light-on-surface-variant">Equal Topics</p>
+              </div>
+            </div>
+            <button id="start-exam-gate-btn" type="button" class="btn-3d-gold px-8 py-3.5 rounded-md text-white font-label text-label-lg inline-flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">play_arrow</span>
+              <span data-design-text-token="label-lg">Start Test Now</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Exam Workspace Grid -->
+      <section id="mcq-exam-grid" class="hidden py-gutter-xl">
+        <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+          <!-- Left Column: Active Question Card -->
+          <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+            <article class="card-3d-metric border border-accent-gold rounded-md p-6 flex flex-col gap-gutter-lg">
+              <!-- Question Meta Header -->
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+                <div class="flex items-center gap-gutter-sm">
+                  <span id="question-number-badge" data-design-text-token="label-lg" class="px-3 py-1 rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg tabular-nums">
+                    Question 1 of 30
+                  </span>
+                  <span id="question-topic" data-design-text-token="label-sm" class="px-3 py-1 rounded-sm bg-light-surface-container text-light-on-surface-variant font-label text-label-sm border border-light-outline-variant">
+                    MS Excel &amp; Shortcuts
+                  </span>
+                </div>
+                <div class="flex items-center gap-gutter-sm text-label-sm font-label text-light-on-surface-variant">
+                  <span class="tabular-nums font-bold text-light-tertiary">+1.0 Mark</span>
+                  <span aria-hidden="true">|</span>
+                  <span>No Negative Marking</span>
+                </div>
+              </div>
+
+              <!-- Question Prompt -->
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 id="question-text" data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface leading-snug">
+                  Which shortcut key is used to insert a new worksheet in Microsoft Excel?
+                </h2>
+                <p id="question-hindi" data-design-text-token="body-md" class="font-devanagari text-body-md text-light-on-surface-variant">
+                  माइक्रोसॉफ्ट एक्सेल (MS Excel) में नई वर्कशीट जोड़ने के लिए किस शॉर्टकट कुंजी का उपयोग किया जाता है?
+                </p>
+              </div>
+
+              <!-- Options List -->
+              <div id="options-container" class="flex flex-col gap-gutter-sm" role="radiogroup" aria-label="Answer Options">
+                <!-- Populated & interactive via script, with initial Q1 rendered -->
+              </div>
+
+              <!-- Question Action Footer -->
+              <div class="pt-gutter-md border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <button id="btn-prev" type="button" class="px-4 py-2.5 rounded-md border border-light-outline bg-light-surface-container-lowest text-light-on-surface font-label text-label-sm hover:bg-light-surface-container-low transition-colors">
+                    Previous
+                  </button>
+                  <button id="btn-clear" type="button" class="px-4 py-2.5 rounded-md border border-light-outline-variant bg-light-surface-container-low text-light-on-surface-variant font-label text-label-sm hover:text-light-primary transition-colors">
+                    Clear Response
+                  </button>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <button id="btn-mark" type="button" class="px-4 py-2.5 rounded-md border border-accent-gold bg-accent-gold/20 text-light-on-surface font-label text-label-sm hover:bg-accent-gold/30 transition-colors">
+                    Mark for Review
+                  </button>
+                  <button id="btn-next" type="button" class="btn-3d-navy px-5 py-2.5 rounded-md text-light-on-primary font-label text-label-lg">
+                    Save &amp; Next
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Instant Result Summary Panel (shown after Submit Test) -->
+            <section id="result-panel" class="hidden card-3d-metric border-2 border-light-tertiary rounded-md p-6 flex flex-col gap-gutter-md" aria-live="polite">
+              <div class="flex items-center justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-headline-lg text-light-tertiary" aria-hidden="true">verified</span>
+                  <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Test Completed — Score Summary</h2>
+                </div>
+                <span data-design-text-token="label-sm" class="px-3 py-1 rounded-full bg-light-tertiary text-light-on-tertiary font-label text-label-sm">Recorded</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+                <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 text-center">
+                  <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Your Score</p>
+                  <p id="result-score" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary tabular-nums mt-1">4 / 5</p>
+                </div>
+                <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 text-center">
+                  <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Accuracy</p>
+                  <p id="result-accuracy" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-tertiary tabular-nums mt-1">80%</p>
+                </div>
+                <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 text-center">
+                  <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Attempted</p>
+                  <p id="result-attempted" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums mt-1">5 / 30</p>
+                </div>
+              </div>
+            </section>
+          </div>
+
+          <!-- Right Column: Candidate Profile, Question Palette & Exam Info -->
+          <aside class="lg:col-span-4 flex flex-col gap-gutter-lg">
+            <!-- Candidate Photo & Identity Card -->
+            <div class="card-3d-metric border border-accent-gold rounded-md p-4 flex items-center gap-gutter-md">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAXqJ2gW2kCnZ7ADhrHy6qNmycO0kXUMSpbuSTHbXBPKCjzzVN_4MoqizAu4kL1qZUrtQdX5ErZP0hxeuUXxGkL7cJ6OBH7TKw-hFYZyMShFZFRSNSb5k0DBDL0mBHzc_Le4XWMz0Oe3FxJyaV8lXnaUeXlzq69EqeY0JqTYxDMKuNCFuHxqyDswNGUGh_ZOsYn9anbowYuCtEcc4lRMo-fVO6uUulW0wMypQjU-O0QpyI3Qyu_1HFm2A" alt="Candidate Photo — Ananya Sharma" class="w-16 h-16 rounded-md object-cover border-2 border-accent-gold shadow-sm shrink-0" data-stitch-original-src="31e80f70b2b44077===../../images/candidate_photo.jpg">
+              <div class="flex flex-col gap-0.5 min-w-0">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-tertiary">Verified Candidate</span>
+                <h2 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface leading-tight">Ananya Sharma</h2>
+                <p data-design-text-token="body-sm" class="font-mono text-body-sm text-light-on-surface-variant tabular-nums">Roll No: RMV-2026-1042</p>
+              </div>
+            </div>
+
+            <div class="card-3d-metric border border-light-outline-variant rounded-md p-5 flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-xs">
+                <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Question Palette</h2>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">30 Qs</span>
+              </div>
+
+              <!-- Status Legend -->
+              <div class="grid grid-cols-2 gap-gutter-xs text-label-sm font-label">
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="w-3.5 h-3.5 rounded-sm bg-light-tertiary inline-block shrink-0" aria-hidden="true"></span>
+                  <span>Answered</span>
+                </div>
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="w-3.5 h-3.5 rounded-sm bg-light-primary inline-block shrink-0" aria-hidden="true"></span>
+                  <span>Current</span>
+                </div>
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="w-3.5 h-3.5 rounded-sm bg-accent-gold inline-block shrink-0" aria-hidden="true"></span>
+                  <span>Marked</span>
+                </div>
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="w-3.5 h-3.5 rounded-sm bg-light-surface-container-high border border-light-outline inline-block shrink-0" aria-hidden="true"></span>
+                  <span>Not Visited</span>
+                </div>
+              </div>
+
+              <!-- 5x5 Question Grid -->
+              <div id="question-palette" class="grid grid-cols-5 gap-2">
+                <!-- Populated by JS -->
+              </div>
+
+              <button id="submit-exam-side" type="button" class="btn-3d-gold w-full py-3 rounded-md text-white font-label text-label-lg mt-gutter-xs">
+                Finish &amp; View Score
+              </button>
+            </div>
+          </aside>
+
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer Section with Deep Slate Canvas & Recessed Inputs -->
+    <footer id="contact" class="bg-footer-parchment text-on-footer-parchment border-t-4 border-accent-gold">
+      <div class="max-w-7xl mx-auto px-page-margin py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+
+          <!-- Left Column: Brand, Address, Portals -->
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDPUk-UUb0vGlgRlkibuE6DnnnCQ5YzIcMWSNS7knlcYn68IMKhkXCM1GdRv_D-jQ4VJJUxTenTZJQt7YWqaRjOTtYWYXRReiapqLvqd390Wkjd9bNkqtASya118aXFseT9qaxioNdzHH2rf4RkyZkQbJ6EnDgGXCZsOT6Oh4GUaTUXziEmELIgbzrlYNWTkuxg5LInvmGd-gmZyXL9G2ZwpZZLZN8X6j-r3Wd__XVXNP54Dfb9XyF-7tw" alt="RM-Vidya Emblem" class="w-16 h-16 rounded-full object-cover border-2 border-accent-gold shadow-md shrink-0" data-stitch-original-src="35f146e9eb7d9a09===../../uploads/final-logo-b1b8c9.png">
+              <div>
+                <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-accent-gold leading-none">RM-Vidya</h3>
+                <p data-design-text-token="label-sm" class="font-devanagari text-label-sm text-on-footer-parchment mt-1">ज्ञान से नई उड़ान</p>
+                <p data-design-text-token="label-sm" class="font-label text-label-sm text-accent-gold mb-1">Computer, Steno &amp; Typing Portal</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-footer-parchment">
+                  A leading comprehensive online platform for Computer &amp; shorthand learning, dictation, and typing, integrated with traditional wisdom for professional growth.
+                </p>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs text-body-sm">
+              <p data-design-text-token="body-sm"><span class="font-bold">Address:</span> Sector 19, Panchkula-134113 (Hry.)</p>
+              <p data-design-text-token="body-sm" class="tabular-nums"><span class="font-bold">Phone:</span> +91 9992502807</p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-md text-label-sm font-label">
+              <a href="#login" class="underline hover:text-accent-gold">
+                <span data-design-text-token="label-sm">Login / Register</span>
+              </a>
+              <a href="#admin" class="underline hover:text-accent-gold">
+                <span data-design-text-token="label-sm">Admin / Login</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Center Column: Feedback Form with Recessed 3D Inputs -->
+          <div class="lg:col-span-5">
+            <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-footer-parchment mb-gutter-sm">Feedback Form</h3>
+            <form id="feedback-form" class="flex flex-col gap-gutter-sm">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-footer-parchment">Name</span>
+                  <input type="text" required placeholder="Your full name" class="input-3d-recessed w-full rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-3 py-1.5 font-body text-body-sm text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:outline-none focus:ring-1 focus:ring-light-primary">
+                </label>
+
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-footer-parchment">WhatsApp Number</span>
+                  <input type="tel" inputmode="numeric" required placeholder="WhatsApp number" class="input-3d-recessed w-full rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-3 py-1.5 font-body text-body-sm text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:outline-none focus:ring-1 focus:ring-light-primary">
+                </label>
+              </div>
+
+              <label data-component-id="input-field-email" data-component-type="input-field" data-component-variant="email" class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-footer-parchment">Gmail</span>
+                <input type="email" required placeholder="yourname@gmail.com" class="input-3d-recessed w-full rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-3 py-1.5 font-body text-body-sm text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:outline-none focus:ring-1 focus:ring-light-primary">
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-footer-parchment">Message</span>
+                <textarea rows="2" required placeholder="Share your feedback or question..." class="input-3d-recessed w-full rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-3 py-1.5 font-body text-body-sm text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:outline-none focus:ring-1 focus:ring-light-primary"></textarea>
+              </label>
+
+              <div class="flex items-center gap-gutter-md">
+                <button type="submit" class="btn-3d-gold px-5 py-2 rounded-sm text-white font-label text-label-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-sm">Submit Feedback</span>
+                </button>
+                <span id="feedback-status" class="hidden font-body text-body-sm text-accent-gold font-bold" role="status">
+                  Thank you! Your feedback has been received.
+                </span>
+              </div>
+            </form>
+          </div>
+
+          <!-- Right Column: Social Media -->
+          <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+            <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-footer-parchment">Social Media</h3>
+            <ul class="flex flex-col gap-gutter-sm text-body-sm">
+              <li class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-accent-gold" aria-hidden="true">public</span>
+                <a href="#social-fb" class="hover:underline font-label text-label-sm">
+                  <span data-design-text-token="label-sm">@rm-vidya</span>
+                </a>
+              </li>
+              <li class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-accent-gold" aria-hidden="true">play_circle</span>
+                <a href="#social-yt" class="hover:underline font-label text-label-sm">
+                  <span data-design-text-token="label-sm">/RM-Vidya</span>
+                </a>
+              </li>
+              <li class="flex items-center gap-gutter-sm">
+                <svg class="w-5 h-5 fill-whatsapp shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.016-1.297-4.984-4.328-5.141-4.531-.141-.203-1.219-1.625-1.219-3.109s.766-2.203 1.047-2.5c.266-.297.594-.375.797-.375.188 0 .391 0 .563.016.172.016.406-.078.641.484.25.578.828 2.016.906 2.156.078.156.125.328.016.531-.094.203-.156.328-.297.5-.156.172-.313.391-.453.516-.156.156-.313.313-.125.625.188.313.813 1.344 1.75 2.172 1.203 1.078 2.219 1.406 2.531 1.563.313.156.5.125.688-.078.188-.219.797-.938 1.016-1.25.203-.313.422-.266.703-.156.297.109 1.844.875 2.156 1.031.313.156.516.234.594.359.078.141.078.797-.172 1.5z"></path>
+                </svg>
+                <a href="https://wa.me/919992502807" target="_blank" rel="noopener noreferrer" class="hover:underline font-label text-label-sm">
+                  <span data-design-text-token="label-sm">+91 9992502807</span>
+                </a>
+              </li>
+            </ul>
+            <div class="pt-gutter-xs">
+              <a href="#youtube-channel" class="btn-3d-gold inline-flex items-center gap-gutter-xs px-4 py-2 rounded-sm text-white font-label text-label-sm transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">smart_display</span>
+                <span data-design-text-token="label-sm">RM-Vidya YouTube Channel</span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const params = new URLSearchParams(window.location.search);
+      const setParam = params.get('set');
+      const setLabelEl = document.getElementById('exam-set-label');
+      if (setParam && setLabelEl) {
+        const match = setParam.match(/test-(\d+)/i);
+        if (match) {
+          setLabelEl.textContent = '— Test ' + match[1];
+        }
+      }
+
+      const QUESTIONS = [
+        {
+          topic: 'MS Office',
+          en: 'Which shortcut key is used to insert a new worksheet in Microsoft Excel?',
+          hi: 'माइक्रोसॉफ्ट एक्सेल (MS Excel) में नई वर्कशीट जोड़ने के लिए किस शॉर्टकट कुंजी का उपयोग किया जाता है?',
+          options: ['Shift + F11', 'Ctrl + N', 'Alt + Shift + F1', 'Ctrl + Shift + W'],
+          answer: 0
+        },
+        {
+          topic: 'Internet, HTML/DHTML',
+          en: 'Which HTML tag is used to create a hyperlink on a web page?',
+          hi: 'वेब पेज पर हाइपरलिंक बनाने के लिए किस HTML टैग का उपयोग किया जाता है?',
+          options: ['&lt;link&gt;', '&lt;a&gt;', '&lt;href&gt;', '&lt;url&gt;'],
+          answer: 1
+        },
+        {
+          topic: 'Windows & Computer Fundamentals',
+          en: 'Which memory is volatile and loses its data when power is turned off?',
+          hi: 'कौन-सी मेमोरी अस्थायी (Volatile) होती है और बिजली बंद होने पर अपना डेटा खो देती है?',
+          options: ['ROM', 'RAM', 'SSD', 'Hard Disk'],
+          answer: 1
+        },
+        {
+          topic: 'Networking',
+          en: 'What does HTTP stand for in web networking?',
+          hi: 'वेब नेटवर्किंग में HTTP का पूरा नाम क्या है?',
+          options: ['HyperText Transfer Protocol', 'High Transmission Text Process', 'Hyperlink Tracking Terminal', 'Host Transfer Text Protocol'],
+          answer: 0
+        },
+        {
+          topic: 'MS Office',
+          en: 'In MS Word, which shortcut key opens the "Find and Replace" dialog box?',
+          hi: 'MS Word में "Find and Replace" डायलॉग बॉक्स खोलने के लिए किस शॉर्टकट कुंजी का उपयोग किया जाता है?',
+          options: ['Ctrl + F', 'Ctrl + R', 'Ctrl + H', 'Ctrl + G'],
+          answer: 2
+        },
+        {
+          topic: 'Internet, HTML/DHTML',
+          en: 'Which combination of technologies is primarily used in DHTML to create interactive web pages?',
+          hi: 'इंटरैक्टिव वेब पेज बनाने के लिए DHTML में मुख्य रूप से किन तकनीकों का संयोजन उपयोग किया जाता है?',
+          options: ['HTML, CSS & JavaScript', 'SQL, PHP & XML', 'FTP, SMTP & TCP', 'BIOS, DOS & GUI'],
+          answer: 0
+        },
+        {
+          topic: 'Windows & Computer Fundamentals',
+          en: 'Which Windows shortcut key is used to open Task Manager directly?',
+          hi: 'Windows में सीधे Task Manager खोलने के लिए किस शॉर्टकट कुंजी का उपयोग किया जाता है?',
+          options: ['Ctrl + Shift + Esc', 'Alt + F4', 'Win + D', 'Ctrl + Alt + Tab'],
+          answer: 0
+        },
+        {
+          topic: 'Networking',
+          en: 'Which networking device operates at the Network Layer (Layer 3) of the OSI model to forward packets between networks?',
+          hi: 'कौन-सा नेटवर्किंग डिवाइस OSI मॉडल के नेटवर्क लेयर (Layer 3) पर कार्य करता है और नेटवर्कों के बीच पैकेट फॉरवर्ड करता है?',
+          options: ['Hub', 'Repeater', 'Router', 'Switch'],
+          answer: 2
+        }
+      ];
+
+      const TOTAL_QUESTIONS = 30;
+      let currentIndex = 0;
+      const selections = { 0: 0 };
+      const marked = new Set([2]);
+
+      const badgeEl = document.getElementById('question-number-badge');
+      const topicEl = document.getElementById('question-topic');
+      const textEl = document.getElementById('question-text');
+      const hindiEl = document.getElementById('question-hindi');
+      const optionsEl = document.getElementById('options-container');
+      const paletteEl = document.getElementById('question-palette');
+      const timerEl = document.getElementById('exam-timer');
+
+      let remainingSeconds = 15 * 60;
+      let timerId = null;
+      let examStarted = false;
+
+      function startExam() {
+        if (examStarted) return;
+        examStarted = true;
+        const gate = document.getElementById('mcq-start-gate');
+        const grid = document.getElementById('mcq-exam-grid');
+        const startTopBtn = document.getElementById('start-exam-btn');
+        const submitTopBtn = document.getElementById('submit-exam-top');
+        if (gate) gate.classList.add('hidden');
+        if (grid) grid.classList.remove('hidden');
+        if (startTopBtn) startTopBtn.classList.add('hidden');
+        if (submitTopBtn) submitTopBtn.classList.remove('hidden');
+
+        timerId = setInterval(function () {
+          if (remainingSeconds <= 0) {
+            clearInterval(timerId);
+            finishExam();
+            return;
+          }
+          remainingSeconds--;
+          const mins = String(Math.floor(remainingSeconds / 60)).padStart(2, '0');
+          const secs = String(remainingSeconds % 60).padStart(2, '0');
+          if (timerEl) timerEl.textContent = mins + ':' + secs;
+        }, 1000);
+      }
+
+      const startTopBtn = document.getElementById('start-exam-btn');
+      const startGateBtn = document.getElementById('start-exam-gate-btn');
+      if (startTopBtn) startTopBtn.addEventListener('click', startExam);
+      if (startGateBtn) startGateBtn.addEventListener('click', startExam);
+
+      function renderQuestion() {
+        const q = QUESTIONS[currentIndex % QUESTIONS.length];
+        badgeEl.textContent = 'Question ' + (currentIndex + 1) + ' of ' + TOTAL_QUESTIONS;
+        topicEl.textContent = q.topic;
+        textEl.textContent = q.en;
+        hindiEl.textContent = q.hi;
+
+        const letters = ['A', 'B', 'C', 'D'];
+        optionsEl.innerHTML = '';
+        q.options.forEach(function (opt, idx) {
+          const isSelected = selections[currentIndex] === idx;
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.setAttribute('role', 'radio');
+          btn.setAttribute('aria-checked', String(isSelected));
+          btn.className = 'w-full text-left flex items-center gap-gutter-md p-4 rounded-md border transition-colors duration-state-change ease-state-change ' +
+            (isSelected
+              ? 'bg-light-primary/10 border-light-primary shadow-sm'
+              : 'bg-light-surface-container-lowest border-light-outline-variant hover:border-light-primary');
+          btn.innerHTML =
+            '<span class="w-8 h-8 rounded-full flex items-center justify-center font-label text-label-sm font-bold shrink-0 ' +
+            (isSelected ? 'bg-light-primary text-light-on-primary' : 'bg-light-surface-container text-light-on-surface') +
+            '">' + letters[idx] + '</span>' +
+            '<span class="font-body text-body-md text-light-on-surface">' + opt + '</span>';
+          btn.addEventListener('click', function () {
+            selections[currentIndex] = idx;
+            renderQuestion();
+            renderPalette();
+          });
+          optionsEl.appendChild(btn);
+        });
+      }
+
+      function renderPalette() {
+        paletteEl.innerHTML = '';
+        for (let i = 0; i < TOTAL_QUESTIONS; i++) {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.textContent = String(i + 1);
+          let cls = 'h-9 rounded-sm font-label text-label-sm tabular-nums border transition-colors ';
+          if (i === currentIndex) {
+            cls += 'bg-light-primary text-light-on-primary border-light-primary font-bold';
+          } else if (marked.has(i)) {
+            cls += 'bg-accent-gold text-light-on-surface border-accent-gold font-bold';
+          } else if (selections[i] !== undefined) {
+            cls += 'bg-light-tertiary text-light-on-tertiary border-light-tertiary font-bold';
+          } else {
+            cls += 'bg-light-surface-container-lowest text-light-on-surface border-light-outline-variant hover:border-light-primary';
+          }
+          btn.className = cls;
+          btn.addEventListener('click', function () {
+            currentIndex = i;
+            renderQuestion();
+            renderPalette();
+          });
+          paletteEl.appendChild(btn);
+        }
+      }
+
+      document.getElementById('btn-prev').addEventListener('click', function () {
+        if (currentIndex > 0) {
+          currentIndex--;
+          renderQuestion();
+          renderPalette();
+        }
+      });
+
+      document.getElementById('btn-next').addEventListener('click', function () {
+        if (currentIndex < TOTAL_QUESTIONS - 1) {
+          currentIndex++;
+          renderQuestion();
+          renderPalette();
+        }
+      });
+
+      document.getElementById('btn-clear').addEventListener('click', function () {
+        delete selections[currentIndex];
+        renderQuestion();
+        renderPalette();
+      });
+
+      document.getElementById('btn-mark').addEventListener('click', function () {
+        if (marked.has(currentIndex)) {
+          marked.delete(currentIndex);
+        } else {
+          marked.add(currentIndex);
+        }
+        renderPalette();
+      });
+
+      function finishExam() {
+        clearInterval(timerId);
+        let correct = 0;
+        let attempted = 0;
+        Object.keys(selections).forEach(function (k) {
+          const idx = Number(k);
+          attempted++;
+          if (selections[idx] === QUESTIONS[idx % QUESTIONS.length].answer) {
+            correct++;
+          }
+        });
+        const accuracy = attempted > 0 ? Math.round((correct / attempted) * 100) : 0;
+        document.getElementById('result-score').textContent = correct + ' / ' + TOTAL_QUESTIONS;
+        document.getElementById('result-accuracy').textContent = accuracy + '%';
+        document.getElementById('result-attempted').textContent = attempted + ' / ' + TOTAL_QUESTIONS;
+        const panel = document.getElementById('result-panel');
+        panel.classList.remove('hidden');
+        panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+
+        try {
+          const KEY = 'rmvidya_platform_metrics_v2';
+          const DEFAULTS = { users: 12000, tests: 2000, subscriptions: 1800, attempted: 150000 };
+          const saved = JSON.parse(localStorage.getItem(KEY) || 'null') || { ...DEFAULTS };
+          saved.attempted = (Number(saved.attempted) || DEFAULTS.attempted) + 1;
+          localStorage.setItem(KEY, JSON.stringify(saved));
+        } catch (_) {}
+      }
+
+      document.getElementById('submit-exam-top').addEventListener('click', finishExam);
+      document.getElementById('submit-exam-side').addEventListener('click', finishExam);
+
+      const form = document.getElementById('feedback-form');
+      const status = document.getElementById('feedback-status');
+      if (form && status) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          status.classList.remove('hidden');
+          form.reset();
+        });
+      }
+
+      renderQuestion();
+      renderPalette();
+    })();
+  </script>
+
+
+</body></html>
